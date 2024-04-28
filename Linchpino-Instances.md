@@ -8,3 +8,4 @@ http://api-dev.linchpino.com:8081/swagger-ui/index.html   ==> https://api-dev.li
 
 ## Linchpino-ui
 https://ui-dev.linchpino.com/
+https://linchpino.liara.run/
